@@ -1,0 +1,25 @@
+appId: com.example.aiassistant
+productName: AI Assistant
+files:
+  - dist/**/*
+  - main.js
+  - preload.js
+  - package.json
+  - assets/**/*
+extraResources:
+  - from: ../backend
+    to: backend
+  - from: ../python
+    to: python
+  - from: ../backend/db.sqlite3
+    to: backend/db.sqlite3
+mac:
+  category: public.app-category.productivity
+  target:
+    - dmg
+    - zip
+  artifactName: "AI-Assistant-${version}-${arch}.${ext}"
+  darkModeSupport: true
+asarUnpack:
+  - backend/**/*
+  - python/**/*

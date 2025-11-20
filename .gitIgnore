@@ -1,0 +1,11 @@
+python/venv/
+electron/node_modules/
+electron/dist/
+electron/release/
+backend/db.sqlite3
+backend/static/
+backend/media/
+
+
+.DS_Store
+*.pyc
